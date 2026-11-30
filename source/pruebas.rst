@@ -1,5 +1,5 @@
 ﻿:date: 2026-09-18
-:modified: 2026-09-18
+:modified: 2026-11-30
 :author: Carlos Félix Pardo Martín
 :license: Creative Commons Attribution-ShareAlike 4.0 International
 :license_url: https://creativecommons.org/licenses/by-sa/4.0/
@@ -9,12 +9,27 @@
 .. sectnum::
    :depth: 2
 
+
 .. contents:: Índice de pruebas:
    :local:
    :depth: 2
 
+
 Pruebas 1ºESO C.COMP
 ====================
+
+1ºESO Placa Base
+----------------
+:download:`Prueba de 1ºESO Placa base.
+<pruebas/1ESO_CCOMP_Placa_base.pdf>`
+
+.. image:: pruebas/_html/1ESO_CCOMP_Placa_base-1.png
+   :width: 240px
+
+.. image:: pruebas/_html/1ESO_CCOMP_Placa_base-2.png
+   :width: 240px
+
+* :ref:`Placa base <informatica-hardware-placabase>` (1 sesión)
 
 
 Pruebas 2ºESO TEDI

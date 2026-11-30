@@ -19,7 +19,6 @@
 import os
 import re
 import sys
-import codecs
 from jinja2 import Environment, FileSystemLoader, Template
 from PIL import Image
 
@@ -46,7 +45,7 @@ def main():
 
    # Render template source and write to file
    rst = env.get_template(source).render()
-   with codecs.open(output, 'w', encoding='utf-8') as fo:
+   with open(output, 'w', encoding='utf-8') as fo:
       fo.write(rst)
    
 

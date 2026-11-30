@@ -169,7 +169,7 @@ Ejercicios
    .. image:: freecad/_images/freecad-p06-ejercicio02b.png
 
    Una vez abierto, debemos marcar la casilla de giro respecto al
-   centro de la figura, girar un **Angulo** de 45º y clicar en **OK**.
+   centro de la figura, girar un **Ángulo** de 45º y clicar en **OK**.
 
    .. image:: freecad/_images/freecad-p06-ejercicio02c.png
 

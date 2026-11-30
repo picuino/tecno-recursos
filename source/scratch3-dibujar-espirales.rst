@@ -104,13 +104,13 @@ pantalla para que dibuje varias espirales con colores.
 
    |br|
 
-#. Ahora vamos a crear un nuevo bloque llamado **triangulo**.
+#. Ahora vamos a crear un nuevo bloque llamado **triángulo**.
 
    Primero pulsamos en el botón mis bloques  |boton-misbloques|
 
    A continuación pulsamos en crear un bloque |boton-crear-bloque|
 
-   Luego cambiamos el nombre del nuevo bloque a **triangulo**
+   Luego cambiamos el nombre del nuevo bloque a **triángulo**
 
    |br|
 
@@ -130,7 +130,7 @@ pantalla para que dibuje varias espirales con colores.
       :width: 337px
 
 
-#. Si hacemos clic sobre el bloque **"definir triangulo"**,
+#. Si hacemos clic sobre el bloque **"definir triángulo"**,
    en la pantalla aparecerá la espiral triangular.
 
    .. image:: scratch3/_images/scratch3-p10-screen-triangulo.png

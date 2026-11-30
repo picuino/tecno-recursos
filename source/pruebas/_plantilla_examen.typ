@@ -57,6 +57,13 @@
   v(0.1cm)
 }
 
+#let hueco(ancho: 30mm) = box(
+  width: ancho,
+  stroke: (bottom: black),
+  outset: (bottom: 0.7mm)
+)
+
+
 
 #let test_puntos_acumulados() = {
   context {

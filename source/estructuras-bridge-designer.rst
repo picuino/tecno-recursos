@@ -36,7 +36,7 @@ Se proporciona y está destinado únicamente para uso educativo.
 Enlaces
 -------
 * `The Bridge Designer, página principal.
-  <http://bridgedesigner.org/>`__
+  <https://bridgedesigner.org/>`__
 * `Instalador Bridge Designer 1.6 para Windows
   <../_static/downloads/bridge-designer-setup-v16j.exe>`__
 * `Bridge Designer, aplicación web 
