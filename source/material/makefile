@@ -8,6 +8,10 @@ CONVERT=magick convert
 OPTIPNG=optipng -quiet -o 6
 
 
+SOURCES := $(wildcard *.typ)
+OBJECTS := $(SOURCES:.typ=.pdf)
+
+
 # --------------------------------------------------------------------
 # THUMBNAILS
 #
@@ -18,6 +22,12 @@ $(THUMBS)/%.png: $(IMAGES)/%.png
 $(THUMBS)/%.jpg: $(IMAGES)/%.jpg
 	$(CONVERT) $<  -strip -resize 480x360 $@
 
+#---------------------------------------------------------------------
+# TYPST FILES
+#
+
+%.pdf: %.typ
+	typst compile $< $@
 
 # --------------------------------------------------------------------
 # ALL FILES
@@ -26,7 +36,8 @@ $(THUMBS)/%.jpg: $(IMAGES)/%.jpg
 
 all: \
 	$(THUMBFILES) \
-
+	$(OBJECTS)
 
 clean:
-	rm -f	 $(THUMBFILES)
+	rm -f $(THUMBFILES)
+	rm -f $(OBJECTS)

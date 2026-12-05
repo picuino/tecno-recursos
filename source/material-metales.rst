@@ -61,11 +61,11 @@ Conductividad
 
 Oxidación
    Hay metales, como el hierro, que se oxidan sin parar hasta que la
-   corrosión les deshace por completo.
+   corrosión los deshace por completo.
 
    Algunos metales como el aluminio, la plata o el plomo se oxidan
    superficialmente y pierden su brillo metálico.
-   Esa capa de óxido superficial les protege impidiendo que progrese
+   Esa capa de óxido superficial los protege impidiendo que progrese
    la oxidación. Así, estos metales son resistentes a la corrosión.
 
    Otros metales como el oro, el platino o el cromo mantienen su brillo
@@ -82,7 +82,7 @@ Propiedades ecológicas
    Muchos metales son inertes y no reaccionan con la naturaleza,
    oxidándose muy lentamente sin producir tóxicos.
 
-   Los metales pesados son muy tóxicos para el medio ambiente.
+   Los metales pesados, sin embargo, son muy tóxicos para el medio ambiente.
 
 Otras propiedades
    Hay metales líquidos a temperatura ambiente (mercurio y galio) que
@@ -266,6 +266,7 @@ Metales ligeros
       Gracias a sus propiedades es muy apreciado para construir prótesis
       médicas, maquinaria aeroespacial, transporte de productos químicos,
       etc.
+
       Con el óxido de titanio se fabrican pinturas y plásticos blancos
       con un color muy puro y muy buena resistencia a la radiación solar.
 
@@ -292,7 +293,7 @@ Metales pesados
       brillante.
 
       Se está intentando reducir su uso en lo posible para evitar
-      las consecuencias de su toxicidad.
+      las consecuencias de su alta toxicidad.
 
       Se utiliza para fabricar fluorescentes, termómetros, amalgama para
       empastes, pilas, etc.
@@ -321,6 +322,7 @@ Metales pesados
       El **cromado** consiste en depositar una capa protectora de cromo
       sobre otro material (plástico, otros metales, etc.) dando un aspecto
       brillante que no se oxida.
+
       Otras aplicaciones son pinturas, curtido de cuero, catalizadores,
       etc.
 
@@ -372,7 +374,7 @@ Metales nobles
 
 Precio de los metales
 ---------------------
-Hay varias referencias, pero la más prestigiosa es la
+Hay varias referencias de precios, pero la más prestigiosa es la
 `bolsa de Londres <https://www.lme.com/>`__.
 Estos precios corresponden al cierre en bolsa sobre el metal puro
 a día 5 de junio de 2024.
@@ -413,11 +415,8 @@ Unidad imprimible
 -----------------
 Unidad en formato imprimible, con preguntas.
 
-| :download:`Materiales metálicos. Formato PDF.
-  <material/materiales-metalicos.pdf>`
-| :download:`Materiales metálicos. Formato DOC.
-  <material/materiales-metalicos.doc>`
-
+:download:`Materiales metálicos. Formato PDF.
+<material/materiales-metalicos.pdf>`
 
 
 Cuestionarios
